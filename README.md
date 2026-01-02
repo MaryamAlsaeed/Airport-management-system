@@ -1,40 +1,59 @@
-# Airport-management-system
-
 Airport Management System
 
 Python – Data Structures Project
 
 Developed a conceptual Airport Management System as part of a Data Structures course.
+
 This academic project demonstrates the practical application of various data structures to manage airport operations efficiently.
 
-⸻
+
 
 Application Overview
-	•	Core features include:
+
+	Core features include:
+	
 	•	Flight scheduling management
+	
 	•	Adding and deleting flights
+	
 	•	Booking tickets and check-in
-	•	Managing baggage for each traveler
+	
+	•	Assigning baggage to travelers
+	
 	•	Adding passengers
+	
+	•	Seat allocation using linear search to find available seats efficiently
+	
 	•	Designed to simulate airport operations in a structured, organized manner.
 
-⸻
+
 
 Data Structures Implemented
-	•	Stack – Used for [example: baggage handling or undo operations]
-	•	Queue – Used for [example: managing check-in lines or flight queues]
-	•	Dictionary – Used for [example: storing flights and passenger information efficiently]
-	•	List – Used for managing collections of passengers, flights, and baggage
-	•	Set – Used for maintaining unique flight numbers or passenger IDs
 
-⸻
+	•	Stack – e.g., managing baggage operations
+	
+	•	Queue – e.g., handling check-in lines and boarding order
+	
+	•	Dictionary – e.g., storing flights and passenger information for fast access
+	
+	•	List – e.g., maintaining collections of flights, passengers, and baggage
+	
+	•	Set – e.g., tracking unique flight numbers or passenger IDs
+	
+	•	Linear Search – e.g., finding the next available seat during booking
+
+
 
 Key Technical Features
-	•	Efficient handling of airport operations through appropriate data structures
+
+	•	Efficient management of airport operations through appropriate data structures
+	
 	•	Robust input validation for all operations
+	
 	•	Event-driven logic to simulate real-time airport processes
 
-⸻
+
 
 🔗 GitHub Repository
+
 https://github.com/MaryamAlsaeed/Airport-management-system
